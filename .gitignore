@@ -1,0 +1,6 @@
+# Only the public page and its files are published.
+/*
+!/.gitignore
+!/.nojekyll
+!/index.html
+!/files/
